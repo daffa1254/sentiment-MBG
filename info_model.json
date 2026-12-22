@@ -1,0 +1,124 @@
+{
+  "data": {
+    "total": 8692,
+    "latih": 7822,
+    "uji": 870,
+    "kelas_total": {
+      "Negatif": 5068,
+      "Positif": 3624
+    },
+    "kelas_latih": {
+      "Negatif": 4561,
+      "Positif": 3261
+    },
+    "kelas_uji": {
+      "Negatif": 507,
+      "Positif": 363
+    }
+  },
+  "baseline": {
+    "kelas_mayoritas": "Negatif",
+    "accuracy_uji": 0.5827586206896552
+  },
+  "mcnemar": {
+    "linear_benar_rbf_salah": 22,
+    "linear_salah_rbf_benar": 24,
+    "p_value": 0.8829959121223965
+  },
+  "versi_sklearn": "1.6.1",
+  "model": {
+    "SVM Linear": {
+      "param": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "C": 0.3
+      },
+      "fitur": 16274,
+      "uji_accuracy": 0.8448275862068966,
+      "uji_macro_f1": 0.8396041794412026,
+      "uji_macro_precision": 0.8417032967032967,
+      "uji_macro_recall": 0.8379138344173309,
+      "cv_accuracy_rata": 0.8274113234681287,
+      "cv_accuracy_std": 0.00829412167648518,
+      "per_kelas": {
+        "Negatif": {
+          "precision": 0.8576923076923076,
+          "recall": 0.8796844181459567,
+          "f1": 0.8685491723466408,
+          "jumlah": 507
+        },
+        "Positif": {
+          "precision": 0.8257142857142857,
+          "recall": 0.7961432506887053,
+          "f1": 0.8106591865357644,
+          "jumlah": 363
+        }
+      },
+      "confusion_matrix": {
+        "urutan": [
+          "Negatif",
+          "Positif"
+        ],
+        "matriks": [
+          [
+            446,
+            61
+          ],
+          [
+            74,
+            289
+          ]
+        ]
+      }
+    },
+    "SVM RBF": {
+      "param": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "gamma": 0.1,
+        "C": 10
+      },
+      "fitur": 16274,
+      "uji_accuracy": 0.8471264367816091,
+      "uji_macro_f1": 0.8419804138198514,
+      "uji_macro_precision": 0.8440934065934067,
+      "uji_macro_recall": 0.840277438179536,
+      "cv_accuracy_rata": 0.8210186055252772,
+      "cv_accuracy_std": 0.005981107914656619,
+      "per_kelas": {
+        "Negatif": {
+          "precision": 0.8596153846153847,
+          "recall": 0.8816568047337278,
+          "f1": 0.8704965920155794,
+          "jumlah": 507
+        },
+        "Positif": {
+          "precision": 0.8285714285714286,
+          "recall": 0.7988980716253443,
+          "f1": 0.8134642356241234,
+          "jumlah": 363
+        }
+      },
+      "confusion_matrix": {
+        "urutan": [
+          "Negatif",
+          "Positif"
+        ],
+        "matriks": [
+          [
+            447,
+            60
+          ],
+          [
+            73,
+            290
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+numpy
+joblib
+Sastrawi
+# GANTI versi scikit-learn dengan versi yang tercetak saat menjalankan latih_simpan_model.py
+# (model harus dimuat dengan versi yang sama dengan saat dilatih).
+scikit-learn==1.6.1
